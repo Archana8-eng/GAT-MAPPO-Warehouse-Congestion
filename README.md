@@ -26,7 +26,7 @@ This repository supports the working paper ***Edge-AI Graph Attention Policy (GA
 
 ## Repository Contents
 
-* `Sankaralingam_2026_GAT_MAPPO_Warehouse_Congestion.pdf` — Standalone working paper / preprint (if included directly in the repo).
+* `GAT_MAPPO_Edge_AI_Warehouse_Bottleneck_Archana.pdf`.
 * **Interactive Simulation Notebook:** Run and inspect experiments directly in [Google Colab](https://colab.research.google.com/drive/1EezXH7MvOGzzmyI07bhxbUo9va4LewAj?usp=sharing).
 
 ---
