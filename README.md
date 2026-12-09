@@ -48,6 +48,7 @@ If you reference this working paper or code in your research, please cite:
   author       = {Sankaralingam, Archana},
   title        = {Edge-AI Graph Attention Policy (GAT-MAPPO) for Dynamic Aisle Congestion \& Bottleneck Resolution in Automated High-Bay Warehouses},
   year         = {2026},
-  howpublished = {Working Paper / Preprint},
-  url          = {[https://colab.research.google.com/drive/1EezXH7MvOGzzmyI07bhxbUo9va4LewAj?usp=sharing](https://colab.research.google.com/drive/1EezXH7MvOGzzmyI07bhxbUo9va4LewAj?usp=sharing)}
-}# GAT-MAPPO-Warehouse-Congestion
+  howpublished = {Preprint(Figshare)},
+doi          = {10.6084/m9.figshare.35262925}
+url          = {https://doi.org}
+ # GAT-MAPPO-Warehouse-Congestion
